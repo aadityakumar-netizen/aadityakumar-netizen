@@ -18,7 +18,7 @@
 <a href="https://github.com/aadityakumar-netizen">
   <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/aditya-kumar04/">
   <img src="https://img.shields.io/badge/LinkedIn-303030?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=adityahorizon04%40gmail.com">
