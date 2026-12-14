@@ -21,10 +21,9 @@
 <a href="YOUR_LINKEDIN_URL">
   <img src="https://img.shields.io/badge/LinkedIn-303030?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="mailto:YOUR_EMAIL_ADDRESS">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=adityahorizon04%40gmail.com">
   <img src="https://img.shields.io/badge/Email-484848?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
 </div>
 
 ---
@@ -141,7 +140,8 @@ goal:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aadityakumar-netizen&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=BDBDBD&icon_color=A3A3A3&include_all_commits=true" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aadityakumar-netizen&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=BDBDBD&icon_color=A3A3A3&include_all_commits=false" alt="GitHub Stats"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadityakumar-netizen&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=BDBDBD" alt="Most Used Languages"/>
 
@@ -176,10 +176,9 @@ I'm always interested in learning, collaborating, and exploring new opportunitie
 <a href="https://www.linkedin.com/in/aditya-kumar04/">
   <img src="https://img.shields.io/badge/Connect_on_LinkedIn-303030?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="adityahorizon04@gmail.com">
-  <img src="https://img.shields.io/badge/Get_in_Touch-484848?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=adityahorizon04%40gmail.com">
+  <img src="https://img.shields.io/badge/Email-484848?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
 <br/><br/>
 
 ### Build with purpose. Learn without limits.
